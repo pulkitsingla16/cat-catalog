@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hell Motors - Home</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Hell Motors</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="Listings.html">Car Listings</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="News.html">News</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Our Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./login.html">Login</a>
+                    </li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <video autoplay muted loop id="hero-video">
+            <source src="video.mp4" type="video/webm">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-content">
+            <h1>Hell Motors</h1>
+            <p>Experience the pinnacle of automotive excellence</p>
+            <a href="Listings.html" class="btn btn-custom btn-lg">Explore Our Collection</a>
+        </div>
+    </header>
+
+    <!-- Featured Cars Section -->
+    <section id="featured" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Featured Vehicles</h2>
+            <div class="row g-4">
+                <!-- Featured Car 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card car-card h-100">
+                        <img src="./1603561 (1).jpg" class="card-img-top" alt="Luxury Sports Car">
+                        <div class="card-body">
+                            <h5 class="card-title">Aston Martin Vantage</h5>
+                            <p class="card-text">A blend of aggressive dynamism and timeless elegance.</p>
+                            <div class="car-specs">
+                                <div class="car-spec">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>3.6s 0-60mph</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-horse-head"></i>
+                                    <span>503 HP</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-gauge-high"></i>
+                                    <span>195 mph Top Speed</span>
+                                </div>
+                            </div>
+                            <a href="car-details.html?id=1" class="btn btn-custom w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Featured Car 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card car-card h-100">
+                        <img src="./rr.jpg" class="card-img-top" alt="Luxury SUV">
+                        <div class="card-body">
+                            <h5 class="card-title">Rolls-Royce Cullinan</h5>
+                            <p class="card-text">The pinnacle of luxury in SUV form, effortlessly capable.</p>
+                            <div class="car-specs">
+                                <div class="car-spec">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>5.0s 0-60mph</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-horse-head"></i>
+                                    <span>563 HP</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-gauge-high"></i>
+                                    <span>155 mph Top Speed</span>
+                                </div>
+                            </div>
+                            <a href="car-details2.html?id=2" class="btn btn-custom w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Featured Car 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card car-card h-100">
+                        <img src="./Porsche_Taycan_2020_1280_09.avif" class="card-img-top" alt="Luxury  Porsche Electric Car">
+                        <div class="card-body">
+                            <h5 class="card-title">Porsche Taycan Turbo S</h5>
+                            <p class="card-text">The future of performance, electrified and exhilarating.</p>
+                            <div class="car-specs">
+                                <div class="car-spec">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <span>2.6s 0-60mph</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-horse-head"></i>
+                                    <span>750 HP</span>
+                                </div>
+                                <div class="car-spec">
+                                    <i class="fas fa-gauge-high"></i>
+                                    <span>161 mph Top Speed</span>
+                                </div>
+                            </div>
+                            <a href="car-details3.html?id=3" class="btn btn-custom w-100">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Our Passion</h2>
+            <div class="row justify-content-center align-items-center" style="min-height: 40vh;">
+                <div class="col-lg-6 text-center">
+                    <p>At Hell Motors, we are driven by an unrelenting passion for automotive excellence. Our curated collection represents the pinnacle of engineering, design, and luxury from the world's most prestigious marques.</p>
+                    <p>Each vehicle in our showcase is more than just a mode of transport; it's a work of art, a testament to human ingenuity, and a symbol of uncompromising quality. We invite you to explore our collection and experience the extraordinary.</p>
+                    <a href="services.html" class="btn btn-custom">Discover Our Services</a>
+                </div>
+            </div>
+        </div>
+    </section>
+                <!-- <div class="col-lg-6">
+                    <img src="path-to-your-image.jpg" class="img-fluid rounded" alt="Luxury car showroom">
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p style="text-align: center;">Have questions or want to learn more about our cars? We'd love to hear from you!</p>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" style="color: white;" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" style="color: white;" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="Your Message" style="color: white;" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-custom w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container">
+            <p style="text-align: center;">&copy; 2024 Luxury Car Showcase. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
